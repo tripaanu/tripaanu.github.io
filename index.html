@@ -147,6 +147,7 @@
   .project:first-of-type{border-top:none; padding-top:0;}
   .project.reverse .p-media{order:2;}
   .project.reverse .p-text{order:1;}
+  .project.fit-text .p-media > img{width:auto; max-width:100%;}
   .media-pair{display:flex; gap:12px; align-items:center;}
   .media-pair > img, .media-pair > .gif-crop{flex:1 1 0; min-width:0;}
   .gif-crop{overflow:hidden; width:auto; margin:0; border-radius:6px; border:1px solid var(--line);}
@@ -164,6 +165,8 @@
   .related-pubs ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px;}
   .related-pubs li{font-size:0.9rem; line-height:1.45;}
   .rp-title{display:block; color:var(--ink);}
+  .rp-title a{color:inherit; text-decoration:none; border-bottom:1px solid var(--line);}
+  .rp-title a:hover{border-bottom-color:currentColor;}
   .rp-venue{display:block; color:var(--ink-soft); font-style:italic; font-size:0.84rem; margin-top:2px;}
   .p-text .tags{margin-top:18px;}
   .p-text .tag{background:var(--paper-alt);}
@@ -280,7 +283,7 @@
     </div>
     <div class="bio">
       <p>I am a computational biomechanics researcher. My work sits at the intersection of human motion sensing, medical image-based digital twins, and damage modeling of soft materials, and spans across spatial scales—from whole-body digital twins to micro-resolution models of a single optic nerve.</p>
-      <p>I develop biofidelic finite element models from medical images, with subject-specific anatomy and material properties, for injury risk assessment under extreme loading conditions. My doctoral research on stress corrosion cracking in polymers provides a strong mathematical foundation in morphology-based constitutive modeling and coupled-physics simulation.</p>
+      <p>I develop finite element models from medical images, with subject-specific anatomy and material properties, for injury risk assessment under extreme loading conditions. My doctoral research on stress corrosion cracking in polymers provided a strong mathematical foundation in morphology-based constitutive modeling and coupled-physics simulation.</p>
 	  <p>Complementing my computational work, I measure human motion using wearable sensors and novel data processing algorithms, both in laboratory and field. Recently, our team is developing an AI-driven workflow for classifying head impacts in youth soccer. Together, these computational and experimental approaches support my broader goal of developing increasingly biofidelic, sensor-informed human digital twins for injury prediction.</p>
     </div>
   </section>
@@ -297,11 +300,11 @@
         </div>
       </div>
       <div class="ri-row">
-        <div class="tags"><span class="tag">Finite Element Modeling</span><span class="tag">Injury Biomechanics</span></div>
+        <div class="tags"><span class="tag">Finite element modeling</span><span class="tag">Injury biomechanics</span></div>
         <div class="tags"><span class="tag">Abaqus (10+ yrs)</span><span class="tag">LS-DYNA</span></div>
       </div>
       <div class="ri-row">
-        <div class="tags"><span class="tag">Medical Image Based Digital Twins</span></div>
+        <div class="tags"><span class="tag">Medical image based digital twins</span></div>
         <div class="tags"><span class="tag">FreeSurfer</span><span class="tag">3D Slicer</span><span class="tag">ANTs</span></div>
       </div>
       <div class="ri-row">
@@ -313,7 +316,7 @@
         <div class="tags"><span class="tag">Abaqus VUMAT/UMAT/HETVAL</span></div>
       </div>
       <div class="ri-row">
-        <div class="tags"><span class="tag">Data Driven Computational Modeling</span></div>
+        <div class="tags"><span class="tag">Data driven computational modeling</span></div>
         <div class="tags"><span class="tag">Python</span><span class="tag">MATLAB</span></div>
       </div>
     </div>
@@ -339,7 +342,7 @@
         <div class="related-pubs">
           <h4>Related publications</h4>
           <ul>
-            <li><span class="rp-title">Effect of individual differences in cortical folds on brain deformation from head accelerations: A computational study</span><span class="rp-venue">Biomechanics and Modeling in Mechanobiology, 2026</span></li>
+            <li><span class="rp-title"><a href="https://link.springer.com/article/10.1007/s10237-026-02095-1" target="_blank" rel="noopener">Effect of individual differences in cortical folds on brain deformation from head accelerations: A computational study</a></span><span class="rp-venue">Biomechanics and Modeling in Mechanobiology, 2026</span></li>
           </ul>
         </div>
       </div>
@@ -354,13 +357,13 @@
         </div>
       </div>
       <div class="p-text">
-        <h3>Instrumented Headband for Head Kinematics</h3>
+        <h3>Instrumented headband for head kinematics</h3>
         <p>Developed a wearable headband with commercially available sensors and an adaptive, wavelet-based filtering method to recover accurate head kinematics during soccer headers. Validated in the lab against reference sensors on an instrumented headform, then field-tested on a human subject.</p>
         <div class="related-pubs">
           <h4>Related publications</h4>
           <ul>
-            <li><span class="rp-title">Field evaluation of a wearable instrumented headband designed for measuring head kinematics</span><span class="rp-venue">Annals of Biomedical Engineering, 2026</span></li>
-            <li><span class="rp-title">Laboratory evaluation of a wearable instrumented headband for rotational head kinematics measurement</span><span class="rp-venue">Annals of Biomedical Engineering, 2025</span></li>
+            <li><span class="rp-title"><a href="https://link.springer.com/article/10.1007/s10439-026-04051-7" target="_blank" rel="noopener">Field evaluation of a wearable instrumented headband designed for measuring head kinematics</a></span><span class="rp-venue">Annals of Biomedical Engineering, 2026</span></li>
+            <li><span class="rp-title"><a href="https://link.springer.com/article/10.1007/s10439-025-03746-7" target="_blank" rel="noopener">Laboratory evaluation of a wearable instrumented headband for rotational head kinematics measurement</a></span><span class="rp-venue">Annals of Biomedical Engineering, 2025</span></li>
           </ul>
         </div>
       </div>
@@ -375,12 +378,12 @@
         </div>
       </div>
       <div class="p-text">
-        <h3>Review and Quantitative Analysis of Head Impacts in Soccer</h3>
+        <h3>Review and Quantitative Analysis of Published Head Kinematics in Soccer</h3>
         <p>Numerous studies have estimated head kinematics and brain deformation in soccer to identify mTBI risk conditions. However, heterogeneity in study design, data collection, and analysis has produced inconsistent findings, and injury risk is infrequently reported. We conducted a quantitative analysis of the existing literature to identify knowledge gaps and specific trends. The review underscores the need for standardized reporting of kinematics and brain deformation to enable mTBI risk estimation and meaningful cross-study comparisons.</p>
         <div class="related-pubs">
           <h4>Related publications</h4>
           <ul>
-            <li><span class="rp-title">Head Kinematics and Brain Tissue Deformation from Soccer Heading: A Review of Implications for Brain Injury Risk</span><span class="rp-venue">arXiv preprint, 2026</span></li>
+            <li><span class="rp-title"><a href="https://arxiv.org/abs/2606.30946" target="_blank" rel="noopener">Head Kinematics and Brain Tissue Deformation from Soccer Heading: A Review of Implications for Brain Injury Risk</a></span><span class="rp-venue">arXiv preprint, 2026</span></li>
           </ul>
         </div>
       </div>
@@ -394,7 +397,7 @@
         </div>
       </div>
       <div class="p-text">
-        <h3>High Resolution Optic Nerve Modeling</h3>
+        <h3>High resolution optic nerve modeling</h3>
         <p>Developed high resolution model of optic nerve using MRI images under under tensile loading, using a 3D-printed, MRI-compatible tension device to reveal stress concentrations at the sub-tissue level.</p>
       </div>
     </div>
@@ -411,8 +414,30 @@
         </div>
       </div>
       <div class="p-text">
-        <h3>Human Digital Twin</h3>
+        <h3>A whole-body human digital twin</h3>
         <p>Developed a novel finite element mesh-morphing workflow — animated at left — to seamlessly graft a subject-specific head model into the skull of a whole-body model, creating an integrated digital twin for injury-risk prediction under military-relevant loading. The morphing pipeline preserves anatomical detail while producing a mesh compatible across both models.</p>
+      </div>
+    </div>
+    <div class="project fit-text">
+      <div class="p-media"><img src="assets/hdpe-phd.png" alt="Chemo-mechanical modeling workflow for HDPE: a morphology-based UMAT with ductile and brittle damage is coupled with crack propagation and a HETVAL diffusion-corrosion model, applied to a double-edge-notched HDPE specimen in bleach water, with results showing the ductile-to-brittle transition in failure time for unexposed and bleach-exposed HDPE" loading="lazy">
+        <div class="tags">
+          <span class="tag">Constitutive Modeling</span>
+          <span class="tag">Fracture Mechanics</span>
+          <span class="tag">Rehbinder's Effect</span>
+          <span class="tag">Chemo-mechanical Modeling</span>
+        </div>
+      </div>
+      <div class="p-text">
+        <h3>Stress corrosion cracking in polymers</h3>
+        <p>High-density polyethylene (HDPE) is widely used in pipe systems for water delivery. Over years of service, dissolved bleach diffuses into the pipe wall and alters the polymer's amorphous phase, changing how the material deforms and shifting failure from ductile to brittle. During my PhD, I developed a damage constitutive model of HDPE based on its morphology and coupled it with a diffusion–corrosion model to predict the crack propagation as the morphology evolves during corrosion.</p>
+        <div class="related-pubs">
+          <h4>Related publications</h4>
+          <ul>
+            <li><span class="rp-title"><a href="https://doi.org/10.1016/j.ijsolstr.2021.01.033" target="_blank" rel="noopener">Chemo-mechanical modeling of static fatigue of high density polyethylene in bleach solution</a></span><span class="rp-venue">International Journal of Solids and Structures, 2021</span></li>
+            <li><span class="rp-title"><a href="https://doi.org/10.1016/j.mechmat.2019.103091" target="_blank" rel="noopener">A morphology based constitutive model for high density polyethylene</a></span><span class="rp-venue">Mechanics of Materials, 2019</span></li>
+            <li><span class="rp-title"><a href="https://doi.org/10.1016/j.engfracmech.2017.06.021" target="_blank" rel="noopener">Modeling of cohesive fracture interacting with a stationary capillary fluid</a></span><span class="rp-venue">Engineering Fracture Mechanics, 2017</span></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -431,7 +456,7 @@
         </div>
       </div>
       <div class="p-text">
-        <h3>Project-Based Teaching: A Vein-Finder Device</h3>
+        <h3>Project-based teaching: a vein-finder device</h3>
         <p>As instructor for Introduction to Biomedical Engineering at Robert Morris University, guided undergraduates through a full hardware design cycle — 3D-printed enclosure, circuit design, and camera setup — to build a working near-infrared vein-finder device, from prototype sketches to a final wearable unit.</p>
       </div>
     </div>
@@ -448,7 +473,7 @@
         <div>
           <div class="t-role">Postdoctoral Researcher</div>
           <div class="t-org">Robert Morris University, University of Wisconsin–Madison</div>
-          <div class="t-org"><a href="https://www.panther.engr.wisc.edu/" target="_blank" rel="noopener">PANTHER</a> · <a href="https://youthheadimpacts.research.wisc.edu/research-team/" target="_blank" rel="noopener">Youth Impact Concussion Research</a></div>
+          <div class="t-org"><a href="https://www.panther.engr.wisc.edu/" target="_blank" rel="noopener">PANTHER</a> · <a href="https://youthheadimpacts.research.wisc.edu/research-team/" target="_blank" rel="noopener">Youth IMpact Concussion Research</a></div>
           <div class="t-org">Advisors: Prof. Rika Carlsen, Prof. Christian Franck</div>
           <div class="t-desc">mTBI risk prediction using subject-specific FE modeling of the human head, wearable headband development, and the whole-body digital twin</div>
         </div>
@@ -474,7 +499,7 @@
         <div>
           <div class="t-role">Research Assistant</div>
           <div class="t-org">TU Kaiserslautern, Germany</div>
-          <div class="t-desc">Design sandwich panels with fiber-reinforced polymer reinforcements. Advisor: Jun. Prof. Dipl. Ing. Matthias Pahn.</div>
+          <div class="t-desc">Design of fiber-reinforced polymers as reinforcement and connectors in sandwich panels. Advisor: Jun. Prof. Dipl. Ing. Matthias Pahn.</div>
         </div>
       </div>
     </div>
@@ -572,6 +597,7 @@
     <div class="foot-bottom">
       <span>ANU TRIPATHI — COMPUTATIONAL BIOMECHANICS</span>
       <span>ROBERT MORRIS UNIVERSITY · GREATER PITTSBURGH AREA</span>
+      <span>© 2026 Anu Tripathi. All rights reserved.</span>
     </div>
   </footer>
 
@@ -597,5 +623,20 @@
   });
 </script>
 
+<script>
+  // Keep figures in .fit-text projects no taller than the text beside them (desktop only).
+  (function(){
+    function fit(){
+      document.querySelectorAll('.project.fit-text').forEach(function(pr){
+        var img = pr.querySelector('.p-media > img'), txt = pr.querySelector('.p-text');
+        img.style.maxHeight = window.innerWidth > 860 ? txt.offsetHeight + 'px' : '';
+      });
+    }
+    window.addEventListener('load', fit);
+    window.addEventListener('resize', fit);
+    if (document.fonts) document.fonts.ready.then(fit);
+    fit();
+  })();
+</script>
 </body>
 </html>
